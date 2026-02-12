@@ -11,6 +11,6 @@ func ShowMenu(){
 
 	fmt.Println("-- MENU --")
 	for i := range len(TEMP_MENU) {
-		fmt.Printf("%d %v\n", i, TEMP_MENU[i])
+		fmt.Printf("%d %v\n", i+1, TEMP_MENU[i])
 	}
 }
